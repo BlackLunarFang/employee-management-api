@@ -1,0 +1,7 @@
+.idea/
+__pycache__/
+*.db
+.venv/
+.env
+GenAi.py
+cls
